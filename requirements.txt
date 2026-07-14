@@ -1,0 +1,3 @@
+requests>=2.31.0
+# Optional, only needed for YAML OpenAPI files:
+PyYAML>=6.0.1
