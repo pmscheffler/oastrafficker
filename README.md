@@ -127,3 +127,8 @@ python oas_traffic_generator.py app.zip \
 ```
 
 Use this only against systems you own or are authorized to test.
+
+## License
+
+This project is licensed under the GNU General Public License v3.0 or later.
+See [LICENSE](LICENSE) for details.

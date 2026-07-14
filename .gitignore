@@ -54,3 +54,6 @@ htmlcov/
 
 # Generated output from this project
 traffic-results.csv
+
+#samples
+oasfiles/*

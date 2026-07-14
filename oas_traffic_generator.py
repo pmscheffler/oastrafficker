@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Generate controlled demo traffic from an OpenAPI 3.x definition.
 
 Designed for authorized testing of demonstration applications. The generator:
