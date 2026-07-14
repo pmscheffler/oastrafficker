@@ -1,0 +1,26 @@
+services:
+  oas-trafficker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: oas-trafficker:local
+    container_name: oas-trafficker
+    environment:
+      # Set these in your shell or in a local .env file (not committed).
+      SENTENCE_API_KEY: ${SENTENCE_API_KEY:-}
+      SENTENCE_BEARER_TOKEN: ${SENTENCE_BEARER_TOKEN:-}
+    volumes:
+      - ./:/work
+    working_dir: /work
+    command:
+      - /work/ves-io-http-loadbalancer-sentence-api-app.zip
+      - --base-url
+      - ${OAS_BASE_URL:-https://YOUR-DEMO-HOST/api}
+      - --requests
+      - ${OAS_REQUESTS:-250}
+      - --concurrency
+      - ${OAS_CONCURRENCY:-8}
+      - --oos-ratio
+      - ${OAS_OOS_RATIO:-0.15}
+      - --csv
+      - /work/traffic-results.csv
